@@ -1,0 +1,6 @@
+{
+  "darwin_arm64": "https://downloads.mongodb.com/compass/mongosh-2.3.0-darwin-arm64.zip",
+  "darwin_x64": "https://downloads.mongodb.com/compass/mongosh-2.3.0-darwin-x64.zip",
+  "linux_x64": "https://downloads.mongodb.com/compass/mongosh-2.3.0-linux-x64.tgz",
+  "windows_x64": "https://downloads.mongodb.com/compass/mongosh-2.3.0-win32-x64.zip"
+}
